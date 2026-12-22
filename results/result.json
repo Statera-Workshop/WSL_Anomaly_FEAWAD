@@ -1,0 +1,17 @@
+{
+ "name": "wsl_feawad",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "AUROC below 0.6",
+ "metric": "AUROC",
+ "value": 0.5115,
+ "chance": 0.5,
+ "first10_loss": 0.32586,
+ "last10_loss": 0.02223,
+ "gpu_h": 0.012,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 07:33",
+ "notes": "FEAWAD (Zhou et al. 2021): autoencoder pre-training, then an MLP on [latent, reconstruction error, normalised residual] trained with the deviation loss jointly with the reconstruction; unlabelled 7581 (148 contaminating letters), 10 labelled anomalies; 4000 steps; seed 777"
+}
